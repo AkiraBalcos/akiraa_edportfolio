@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Akira Gabrielle</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">aekii.</div>
+
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTACT SECTION -->
+    <section class="page-container">
+
+        <p class="small-title">LET'S CONNECT</p>
+
+        <h1 class="page-title">Get In Touch</h1>
+
+        <p class="page-description">
+            Have a question, project idea, or just want to connect?
+            Feel free to reach out! I would love to hear from you.
+        </p>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h2>Contact Information</h2>
+
+                <p>
+                    You can reach me through the following platforms.
+                    I'm always open to meeting new people and
+                    exploring new opportunities.
+                </p>
+
+                <div class="contact-detail">
+                    <h3>Email</h3>
+                    <a href="mailto:akiragabrielle18@gmail.com">
+                        akiragabrielle18@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Facebook</h3>
+                    <a href="https://www.facebook.com/share/1Cne1gkL4p/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Akira Gabrielle Balcos
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/AkiraBalcos"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        github.com/AkiraBalcos
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Location</h3>
+                    <p>Dicklum, Manolo Fortich, Bukidnon, Philippines</p>
+                </div>
+
+            </div>
+
+            <div class="contact-form">
+
+                <h2>Send Me a Message</h2>
+
+                <form action="mailto:akiragabrielle18@gmail.com"
+                      method="post"
+                      enctype="text/plain">
+
+                    <label for="name">Your Name</label>
+                    <input type="text"
+                           id="name"
+                           name="Name"
+                           placeholder="Enter your name"
+                           required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email"
+                           id="email"
+                           name="Email"
+                           placeholder="Enter your email"
+                           required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text"
+                           id="subject"
+                           name="Subject"
+                           placeholder="Enter subject"
+                           required>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                              name="Message"
+                              rows="5"
+                              placeholder="Write your message here..."
+                              required></textarea>
+
+                    <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="page-container">
+
+        <p class="small-title">EXPLORE THE AREA</p>
+
+        <h2 class="page-title">My Favorite Locations</h2>
+
+        <p class="page-description">
+            Explore some of the important places and destinations
+            around Dicklum and Manolo Fortich, Bukidnon.
+        </p>
+
+        <!-- MAP -->
+        <div id="map"></div>
+
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="js/map.js"></script>
+
+    <footer>
+        <p>© 2026 Akira Gabrielle | Personal Portfolio</p>
+        <p>Fortes Fortuna Adiuvat.</p>
+    </footer>
+</body>
+</html>
